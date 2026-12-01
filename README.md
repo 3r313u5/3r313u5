@@ -9,8 +9,7 @@ Construyo interfaces interactivas, arquitecturas agénticas con control humano y
 ### 🌐 Conecta conmigo
 
 - 💼 **LinkedIn:** [linkedin.com/in/dm-martin](https://www.linkedin.com/in/dm-martin) — trayectoria profesional, enfoque técnico y contacto directo
-- 🎥 **Instagram:** [@daanimartin73](https://www.instagram.com/daanimartin73/) — *Build in Public* visual, interfaces y flujos reales
-- 🚀 **Portfolio / Landing:** *(en despliegue sobre Coolify)*
+- 🚀 **Portfolio / Landing:** [github.com/3r313u5/portfolio](https://github.com/3r313u5/portfolio) *(código público · despliegue en Coolify en preparación)*
 
 ---
 
