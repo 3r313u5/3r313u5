@@ -18,7 +18,7 @@ Construyo aplicaciones web deterministas, arquitecturas agénticas con control h
 <!-- PRODUCTS:START -->
 | Producto | Estado | Fase actual | Enlaces | Qué resuelve |
 | --- | --- | --- | --- | --- |
-| **TimeTuck** | En vivo · Fase 2A | Fase 2A en vivo · Google Calendar bidireccional | [Demo](https://timetuck.51.170.62.89.sslip.io) · [Código](https://github.com/3r313u5/timetuck) | Planificador multiusuario con zonas IANA, validación DST y aislamiento en PostgreSQL |
+| **TimeTuck** | En vivo · Planificación y seguimiento | Planificación y seguimiento del tiempo en vivo | [Demo](https://timetuck.51.170.62.89.sslip.io) · [Código](https://github.com/3r313u5/timetuck) | Planificador multiusuario con zonas IANA, validación DST y aislamiento en PostgreSQL |
 | **OpenRep** | En vivo · Fase 1 | Fase 1 en vivo · Multiusuario y 6 pilares | [Demo](https://openrep.51.170.62.89.sslip.io) · [Código](https://github.com/3r313u5/openrep) | Hub de entrenamiento y salud sobre mapa SVG propio con semántica estricta null !== 0 |
 | **TraceLane** | En desarrollo · Fase A | Fase A en curso (monorepo y protocolo) | Local (Fase A) | Orquestación visual para Claude Code y Codex con enrutado en 3 capas, worktrees y puerta cruzada |
 <!-- PRODUCTS:END -->
