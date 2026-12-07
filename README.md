@@ -19,7 +19,7 @@ Construyo aplicaciones web deterministas, arquitecturas agénticas con control h
 | Producto | Estado | Fase actual | Enlaces | Qué resuelve |
 | --- | --- | --- | --- | --- |
 | **TimeTuck** | En vivo · Planificación y seguimiento | Planificación y seguimiento del tiempo en vivo | [Demo](https://timetuck.51.170.62.89.sslip.io) · [Código](https://github.com/3r313u5/timetuck) | Planificador multiusuario con zonas IANA, validación DST y aislamiento en PostgreSQL |
-| **OpenRep** | En vivo · Fase 1 | Fase 1 en vivo · Multiusuario y 6 pilares | [Demo](https://openrep.51.170.62.89.sslip.io) · [Código](https://github.com/3r313u5/openrep) | Hub de entrenamiento y salud sobre mapa SVG propio con semántica estricta null !== 0 |
+| **OpenRep** | En vivo | Fase 2 en curso · Sesión en vivo móvil | [Demo](https://openrep.51.170.62.89.sslip.io) · [Código](https://github.com/3r313u5/openrep) | Hub de entrenamiento y salud sobre mapa SVG propio con semántica estricta null !== 0 |
 | **TraceLane** | Semilla en uso en Orca | Prototipo autoalojable en pausa · 5 de 6 hitos | Local (Fase A) | Una matriz compartida con Orca para elegir modelo, esfuerzo y revisión cruzada |
 <!-- PRODUCTS:END -->
 
