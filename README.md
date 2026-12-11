@@ -1,8 +1,9 @@
 # Daniel Martín (`@3r313u5`)
 
-**Desarrollador Fullstack TypeScript · Sistemas Agénticos · Infraestructura Linux / Docker**
+**Automatización con IA y Claude Code · Captación y atención de clientes**
 
-Construyo aplicaciones web deterministas, arquitecturas agénticas con control humano y micro-SaaS desplegados sobre nube propia (**Linux ARM64 + Docker + Coolify + PostgreSQL + Valkey + Tailscale**).
+Trabajo con Claude Code en la terminal y pruebo lo que genera antes de publicarlo. TimeTuck y OpenRep están en producción, con demo y código abiertos.
+Antes capté y atendí clientes en mis propios proyectos: una academia de ciencias durante siete años y un servicio de entrenamiento personal.
 
 ---
 
