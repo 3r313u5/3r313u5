@@ -21,7 +21,7 @@ Antes capté y atendí clientes en mis propios proyectos: una academia de cienci
 | --- | --- | --- | --- | --- |
 | **TimeTuck** | En vivo · Planificación y seguimiento | Planificación y seguimiento del tiempo en vivo | [Demo](https://timetuck.51.170.62.89.sslip.io) · [Código](https://github.com/3r313u5/timetuck) | Planificador multiusuario con zonas IANA, validación DST y aislamiento en PostgreSQL |
 | **OpenRep** | En vivo | Fase 2 en curso · Sesión en vivo móvil | [Demo](https://openrep.51.170.62.89.sslip.io) · [Código](https://github.com/3r313u5/openrep) | Hub de entrenamiento y salud sobre mapa SVG propio con semántica estricta null !== 0 |
-| **TraceLane** | Semilla en uso en Orca | Prototipo autoalojable en pausa · 5 de 6 hitos | Local (Fase A) | Una matriz compartida con Orca para elegir modelo, esfuerzo y revisión cruzada |
+| **TraceLane** | Enrutado por calidad disponible mediante ruta | Prototipo autoalojable en pausa · 5 de 6 hitos | Local (Fase A) | Calidad primero para elegir modelo, esfuerzo y revisión cruzada, con la cuota de cada suscripción como desempate |
 <!-- PRODUCTS:END -->
 
 > Este bloque se sincroniza automáticamente con `npm run sync:all` a partir del `portfolio.manifest.json` de cada proyecto, y la landing lo consulta en vivo desde GitHub.
