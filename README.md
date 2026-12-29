@@ -21,7 +21,7 @@ Antes capté y atendí clientes en mis propios proyectos: una academia de cienci
 | --- | --- | --- | --- | --- |
 | **TimeTuck** | En vivo · Planificación y seguimiento | Planificación y seguimiento del tiempo en vivo | [Demo](https://timetuck.51.170.62.89.sslip.io) · [Código](https://github.com/3r313u5/timetuck) | Planificador multiusuario con zonas IANA, validación DST y aislamiento en PostgreSQL |
 | **OpenRep** | En vivo | Fase 2 en curso · Sesión en vivo móvil | [Demo](https://openrep.51.170.62.89.sslip.io) · [Código](https://github.com/3r313u5/openrep) | Hub de entrenamiento y salud sobre mapa SVG propio con semántica estricta null !== 0 |
-| **TraceLane** | Enrutado por calidad disponible mediante ruta | Prototipo autoalojable en pausa · 5 de 6 hitos | Local (Fase A) | Calidad primero para elegir modelo, esfuerzo y revisión cruzada, con la cuota de cada suscripción como desempate |
+| **TraceLane** | Orca · G6 con reparto y calibración local | Prototipo autoalojable en pausa · 5 de 6 hitos | Local (Fase A) | Planificación, ejecución y una revisión independiente según la tarea y las cuotas disponibles |
 | **MisioNero** | Vista previa técnica | Demo web con dos casos ficticios | [Demo](https://misionero.51.170.62.89.sslip.io) · [Código](https://github.com/3r313u5/misionero-v2) | Busca plaza para recuperar una clase o tres huecos para preparar una presentación. Tú decides si confirmas la propuesta. |
 <!-- PRODUCTS:END -->
 
