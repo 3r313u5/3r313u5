@@ -1,9 +1,10 @@
 # Daniel Martín (`@3r313u5`)
 
-**Automatización con IA y Claude Code · Captación y atención de clientes**
+**Desarrollo de software y automatización con IA · Claude Code y Codex**
 
-Trabajo con Claude Code en la terminal y pruebo lo que genera antes de publicarlo. TimeTuck y OpenRep están en producción, con demo y código abiertos.
-Antes capté y atendí clientes en mis propios proyectos: una academia de ciencias durante siete años y un servicio de entrenamiento personal.
+Creé y mantengo dos aplicaciones en producción. Con **TimeTuck** puedes planificar tu semana y comparar el tiempo previsto con el real. Con **Set2Sweat** puedes ajustar tu rutina, registrar series desde el móvil y seguir tu progreso por ejercicio y grupo muscular.
+
+Trabajo con TypeScript, Next.js y PostgreSQL. Verifico los cambios con pruebas automáticas y revisión independiente. Antes de dedicarme al software dirigí una academia de ciencias durante siete años y creé un servicio de entrenamiento personal.
 
 ---
 
